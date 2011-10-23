@@ -21,7 +21,7 @@ A more exhaustive check will ensure that the package can be used by an applicati
     $ cd passport-facebook-test
     $ cp -R ../passport-facebook/examples/login login
     $ cd login
-    $ npm install ../../junction-facebook
+    $ npm install ../../passport-facebook
     $ npm install
     $ node app.js
 
