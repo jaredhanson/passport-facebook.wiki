@@ -1,1 +1,5 @@
-Welcome to the passport-facebook wiki!
+Welcome to the Passport-Facebook wiki!
+
+## Maintainers
+
+[[How To Deliver a Release]]
